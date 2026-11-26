@@ -1,10 +1,16 @@
 {
-  "version": "1.2.5",
-  "url": "https://cdn.jsdelivr.net/gh/Noob-rabbit/qqmusic-lite@main/pkg/QQMusicLite-1.2.5.zip",
-  "sha256": "6f423ff241920f4005b30f72a512e33908ead3dc9e3e5cc3ad51eb7df2f5728a",
-  "size": 16122109,
-  "notes": "- 记住上次退出时的状态：播放模式、音质、音量、桌面歌词、当前队列和播放位置（存在 state.json，换 profile 也不丢）\n- 重启后点播放键会从上次那首、上次的位置接着放\n- 安装器版本号跟随主程序；安装包改名成 QQMusicLite-Setup-<版本>-win64.zip，每次发版一起更新\n- 检查更新支持多源（jsDelivr / raw / GitHub），单源 8 秒超时",
+  "version": "1.2.6",
+  "url": "https://cdn.jsdelivr.net/gh/Noob-rabbit/qqmusic-lite@main/pkg/QQMusicLite-1.2.6.zip",
+  "sha256": "2369d621098d0e59c725257b263c4cc09c59518091f28c016431e2bead8d1233",
+  "size": 11968165,
+  "notes": "- 支持差量更新：清单里的 delta 命中当前版本时只下补丁包（3~4 MB，整包 15 MB）\n- 包体瘦身：构建时裁掉 unittest/email/pydoc 等用不到的模块\n- 记住上次状态：播放模式、音质、音量、桌面歌词、队列与播放位置\n- 安装器版本跟随主程序，安装包按版本命名",
+  "delta": {
+    "base": "1.2.5",
+    "url": "https://cdn.jsdelivr.net/gh/Noob-rabbit/qqmusic-lite@main/pkg/QQMusicLite-1.2.6-delta.zip",
+    "sha256": "4be5c456c227a824faaaf7d6a58814beda4121e64317cfa868d3441603f65302",
+    "size": 3308976
+  },
   "mirrors": [
-    "https://github.com/Noob-rabbit/qqmusic-lite/releases/download/v1.2.5/QQMusicLite-1.2.5.zip"
+    "https://github.com/Noob-rabbit/qqmusic-lite/releases/download/v1.2.6/QQMusicLite-1.2.6.zip"
   ]
 }
