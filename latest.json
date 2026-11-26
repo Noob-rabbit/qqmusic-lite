@@ -1,7 +1,10 @@
 {
-  "version": "1.2.4",
-  "url": "https://github.com/Noob-rabbit/qqmusic-lite/releases/download/v1.2.4/QQMusicLite-1.2.4.zip",
-  "sha256": "73b9e13acea7804ae781aaf9de30596431fe6ce34b9c4fc73c99144a78104f24",
-  "size": 16120842,
-  "notes": "- 检查更新支持多源：raw.githubusercontent → jsDelivr → gcore → GitHub 官方，谁先通用谁\n- 单源超时从 20s×3 降到 8s×1，网络不通时不再干等一分钟；失败会说明是哪个域名失败\n- 清单里的 zip 地址改成绝对地址，镜像源也能正确指向 GitHub Release 资产"
+  "version": "1.2.5",
+  "url": "https://cdn.jsdelivr.net/gh/Noob-rabbit/qqmusic-lite@main/pkg/QQMusicLite-1.2.5.zip",
+  "sha256": "6f423ff241920f4005b30f72a512e33908ead3dc9e3e5cc3ad51eb7df2f5728a",
+  "size": 16122109,
+  "notes": "- 记住上次退出时的状态：播放模式、音质、音量、桌面歌词、当前队列和播放位置（存在 state.json，换 profile 也不丢）\n- 重启后点播放键会从上次那首、上次的位置接着放\n- 安装器版本号跟随主程序；安装包改名成 QQMusicLite-Setup-<版本>-win64.zip，每次发版一起更新\n- 检查更新支持多源（jsDelivr / raw / GitHub），单源 8 秒超时",
+  "mirrors": [
+    "https://github.com/Noob-rabbit/qqmusic-lite/releases/download/v1.2.5/QQMusicLite-1.2.5.zip"
+  ]
 }
