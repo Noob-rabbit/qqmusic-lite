@@ -1,0 +1,7 @@
+{
+  "version": "1.1.1",
+  "url": "QQMusicLite-1.1.1.zip",
+  "sha256": "b6a08b2936406b5dc9aa94ed4e05fc27cead7c2be7b7fb1b175a4195038d849e",
+  "size": 16048341,
+  "notes": "- 更新前自动备份登录态/歌单到 %LOCALAPPDATA%\\QQMusicLite\\backups（保留最近 5 份）\n- 启动时如果 config.json 丢了，会自动从最近备份恢复\n- 新增「在线更新」：右上角 ⟳ 更新，一键下载覆盖并自动重启\n- 卸载重写：有界面、会先结束播放器及其 Edge 子进程，删不干净会明确提示\n- 安装器遇到无权限目录时，可一键以管理员身份重试"
+}
