@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "url": "QQMusicLite-1.1.1.zip",
-  "sha256": "b6a08b2936406b5dc9aa94ed4e05fc27cead7c2be7b7fb1b175a4195038d849e",
-  "size": 16048341,
-  "notes": "- 更新前自动备份登录态/歌单到 %LOCALAPPDATA%\\QQMusicLite\\backups（保留最近 5 份）\n- 启动时如果 config.json 丢了，会自动从最近备份恢复\n- 新增「在线更新」：右上角 ⟳ 更新，一键下载覆盖并自动重启\n- 卸载重写：有界面、会先结束播放器及其 Edge 子进程，删不干净会明确提示\n- 安装器遇到无权限目录时，可一键以管理员身份重试"
+  "version": "1.2.4",
+  "url": "https://github.com/Noob-rabbit/qqmusic-lite/releases/download/v1.2.4/QQMusicLite-1.2.4.zip",
+  "sha256": "73b9e13acea7804ae781aaf9de30596431fe6ce34b9c4fc73c99144a78104f24",
+  "size": 16120842,
+  "notes": "- 检查更新支持多源：raw.githubusercontent → jsDelivr → gcore → GitHub 官方，谁先通用谁\n- 单源超时从 20s×3 降到 8s×1，网络不通时不再干等一分钟；失败会说明是哪个域名失败\n- 清单里的 zip 地址改成绝对地址，镜像源也能正确指向 GitHub Release 资产"
 }
